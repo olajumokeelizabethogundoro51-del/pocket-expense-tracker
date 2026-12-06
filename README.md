@@ -1,16 +1,48 @@
-# React + Vite
+# Pocket Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple expense tracking application built with React and Vite. It helps users record their expenses, organize them by category, and monitor their total spending.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new expenses with a title, amount, and category.
+- View a list of recorded expenses.
+- Calculate total expenses automatically.
+- Filter expenses by category.
+- Delete expenses.
+- Save expenses using localStorage so they remain after refreshing the page.
+- Responsive layout for desktop and mobile screens.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- CSS
+- Vite
+- HTML
+- localStorage
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone or download the project.
+2. Open the project folder in VS Code.
+3. Run `npm install` in the terminal.
+4. Run `npm run dev` to start the development server.
+5. Open the local URL shown in your terminal.
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── ExpenseForm.jsx
+│   ├── ExpenseItem.jsx
+│   ├── ExpenseList.jsx
+│   └── Summary.jsx
+├── App.jsx
+├── index.css
+└── main.jsx
+```
+
+## Author
+
+Built as a React learning project.
