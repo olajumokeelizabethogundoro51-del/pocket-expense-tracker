@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Pocket Expense Tracker
 
 A simple expense tracking application built with React and Vite. It helps users record their expenses, organize them by category, and monitor their total spending.
@@ -44,10 +43,19 @@ src/
 └── main.jsx
 ```
 
+
+## Screenshots
+
+### All Expenses
+![All Expenses](./expenses.png)
+
+### Filtered Expenses
+![Filtered Expenses](./filtered-expenses.png)
+
+### Mobile View
+![Mobile View](./mobile-view.png)
+
+
 ## Author
 
 Built as a React learning project.
-=======
-# pocket-expense-tracker
-A simple React app for tracking daily expenses.
->>>>>>> a052ec29de3332ba85f7d130561e6fddca17908c
